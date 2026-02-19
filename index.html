@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Finance Tracker</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+  <h1>Student Finance Tracker</h1>
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#records">Records</a>
+    <a href="#add">Add</a>
+    <a href="#settings">Settings</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section id="dashboard">
+  <h2>Dashboard</h2>
+  <div id="stats" aria-live="polite"></div>
+</section>
+
+<section id="records">
+  <h2>Transactions</h2>
+
+  <input
+    type="text"
+    id="search"
+    placeholder="Regex search…"
+    aria-label="Search transactions"
+  />
+
+  <table>
+    <thead>
+      <tr>
+        <th>Description</th>
+        <th>Amount</th>
+        <th>Category</th>
+        <th>Date</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="table-body"></tbody>
+  </table>
+</section>
+
+<section id="add">
+  <h2>Add Transaction</h2>
+
+  <form id="form">
+    <label>Description
+      <input id="description" required />
+    </label>
+
+    <label>Amount
+      <input id="amount" required />
+    </label>
+
+    <label>Category
+      <input id="category" required />
+    </label>
+
+    <label>Date
+      <input type="date" id="date" required />
+    </label>
+
+    <button>Add</button>
+    <p id="form-error" role="status"></p>
+  </form>
+</section>
+
+<section id="settings">
+  <h2>Settings</h2>
+  <button id="export">Export JSON</button>
+  <input type="file" id="import" />
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>Track your student spending efficiently.</p>
+  <p>Email: yourname@email.com</p>
+  <p>GitHub: github.com/yourusername</p>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 Student Finance Tracker</p>
+</footer>
+
+<script type="module" src="scripts/app.js"></script>
+</body>
+</html>
